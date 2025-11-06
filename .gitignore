@@ -1,0 +1,97 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# ==========================
+# Django
+# ==========================
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+
+# Django media and static files
+/media
+/static
+/staticfiles
+/assets
+
+# If using Django collectstatic output directory
+/static_root/
+collected_static/
+
+# Local development settings
+/local_settings.py
+/.env
+.env
+.env.*
+
+# ==========================
+# Virtual Environment
+# ==========================
+venv/
+env/
+ENV/
+.venv/
+.env.bak/
+
+# ==========================
+# IDE / Editor files
+# ==========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ==========================
+# OS generated files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Migrations (optional)
+# ==========================
+# Uncomment if you don't want to track initial migrations
+# **/migrations/
+# !**/migrations/__init__.py
+
+# ==========================
+# Testing / Coverage
+# ==========================
+.coverage
+*.cover
+*.py,cover
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+coverage.xml
+nosetests.xml
+test-results.xml
+*.mo
+
+# ==========================
+# Other Common Tools
+# ==========================
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Pylint
+pylint-report.txt
+pylint-output.txt
+
+# VSCode Python debugging
+.pytest_cache/
